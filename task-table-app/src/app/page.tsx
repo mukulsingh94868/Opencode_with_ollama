@@ -101,7 +101,7 @@ export default function Home() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 flex items-center justify-between">
           <div>
-            <h1 className="text-3xl font-bold text-black">Task Manager</h1>
+            <h1 className="text-3xl font-bold text-black">Task Coordinator</h1>
             <p className="mt-2 text-gray-700">
               Manage and track your team&apos;s tasks with sorting and
               pagination.

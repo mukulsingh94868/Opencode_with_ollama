@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Task Manager - Data Table",
+  title: "Task Coordinator - Data Table",
   description: "Reusable data table component with sorting and pagination",
 };
 
